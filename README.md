@@ -9,7 +9,7 @@ Reg no. :212223220111
 To Design a wireframe diagram for a generic application or website using Balsamiq
 
 ## Problem statement 
-To design a user-friendly wireframe for a location tracking application using Balsamiq with proper layout and navigation flow.
+To design a user-friendly wireframe for a ATTENDANCE tracking application using Balsamiq with proper layout and flow.
 
 ## Algorithm:
 
